@@ -148,7 +148,7 @@ def evaluate_full(results_path: str | Path, specbook_path: str | Path) -> dict:
 if __name__ == "__main__":
     report = evaluate_full(
         results_path="output/full_results.json",
-        specbook_path="data/specboook.xlsx",
+        specbook_path="data/specbook.xlsx",
     )
 
     for row in report["rows"]:

@@ -12,7 +12,7 @@ from main_full import DATA_DIR, OUTPUT_DIR, main as run_pipeline
 APP_BLUE = "#4463fc"
 
 RESULTS_PATH = OUTPUT_DIR / "full_results.json"
-SPECBOOK_PATH = DATA_DIR / "specboook.xlsx"
+SPECBOOK_PATH = DATA_DIR / "specbook.xlsx"
 USAGE_LOG_PATH = OUTPUT_DIR / "usage_log.jsonl"
 
 
@@ -206,7 +206,7 @@ st.markdown('<div class="section">', unsafe_allow_html=True)
 st.markdown("## Session 1｜匯入資料")
 
 uploaded_files = st.file_uploader(
-    "上傳 datasheet PDF 或 specboook.xlsx",
+    "上傳 datasheet PDF 或 specbook.xlsx",
     type=["pdf", "xlsx"],
     accept_multiple_files=True,
 )

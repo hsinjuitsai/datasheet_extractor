@@ -78,7 +78,7 @@ def evaluate_dimensions(results_path: str | Path, specbook_path: str | Path) -> 
 if __name__ == "__main__":
     report = evaluate_dimensions(
         results_path="output/dimensions_results.json",
-        specbook_path="data/specboook.xlsx",
+        specbook_path="data/specbook.xlsx",
     )
 
     for row in report["rows"]:
